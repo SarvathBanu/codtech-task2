@@ -1,0 +1,19 @@
+CODTECH INTERNSHIP – TASK 2
+
+In this task I created a database, created a table,
+inserted sample values, and executed basic SQL queries
+such as SELECT, UPDATE and DELETE.
+
+Sample SQL used:
+
+CREATE DATABASE task2_db;
+USE task2_db;
+
+CREATE TABLE students(
+  id INT,
+  name VARCHAR(50),
+  marks INT
+);
+
+INSERT INTO students VALUES (1,'Asha',90);
+SELECT * FROM students;
